@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(3, 3, 121);
+    
+}
+
+h1{
+    font-family: sans-serif;
+    color: azure;
+    text-align: center;
+    margin-top: 50px;
+    font-size: xxx-large;
+}
+h3{
+    font-family: sans-serif;
+    color: azure;
+    text-align: center;
+    font-weight: 10;
+    font-size: x-large;
+
+}
+.intro{
+    font-family: 'Montserrat', sans-serif;
+    background: azure;
+    max-width: 480px;
+    height: 120px;
+    padding: 30px;
+    padding-bottom: 50px;
+    margin-top: 60px;
+    margin-left: 100px;
+    line-height: 1.55;
+    border-radius: 30px;
+    font-weight: 100;
+    font-size: larger;
+}
+.img-1{
+    width: 500px;
+    height: 300px;
+    margin-top: 55px;
+    border-radius: 30px;
+}
+.left-column{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+#img-2{
+    border-radius: 30px;
+    margin-top: 40px;
+
+}
+.right-column{
+    display: flex;
+    flex-direction: column;
+}
+.txt1{
+    color: azure;
+    margin-left: 120px;
+    line-height: 35px;
+    font-size: x-large;
+    font-weight: lighter;
+}
+.mainContainer{
+    display: flex;
+    gap: 70px;
+}
+.img-1:hover{
+    transform: scale(1.05);
+}
+#img-2:hover{
+    transform: scale(1.05);
+}
